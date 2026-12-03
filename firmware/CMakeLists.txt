@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.16)
+# Do not resolve Git revisions against a parent repository outside the unpacked SDK.
+get_filename_component(sdk_parent "$ENV{IDF_PATH}" DIRECTORY)
+if(WIN32)
+  set(ENV{GIT_CEILING_DIRECTORIES} "${sdk_parent};$ENV{GIT_CEILING_DIRECTORIES}")
+else()
+  set(ENV{GIT_CEILING_DIRECTORIES} "${sdk_parent}:$ENV{GIT_CEILING_DIRECTORIES}")
+endif()
+set(COMPONENTS src __pio_env)
+if(CQV_WIFI_BUILD)
+  set(SDKCONFIG_DEFAULTS "sdkconfig.defaults;sdkconfig.vehicle-wifi.defaults")
+endif()
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(chong_quen)
+if(CQV_WIFI_BUILD)
+  # Size-only tuning; keep the original partition table and TLS verification.
+  idf_build_replace_option_from_property(COMPILE_OPTIONS "-Os" "-Oz")
+endif()

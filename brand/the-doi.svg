@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Chống Quên: hai thẻ cùng nhóm">
+  <rect width="192" height="192" fill="#244eb1"/>
+  <g fill="none" stroke-linejoin="round" stroke-width="7">
+    <rect x="43" y="54" width="61" height="85" rx="21" transform="rotate(-20 73.5 96.5)" stroke="#b9cef6"/>
+    <rect x="78" y="55" width="62" height="85" rx="21" transform="rotate(17 109 97.5)" fill="#244eb1" stroke="#fffaf0"/>
+    <circle cx="104" cy="76" r="4.5" fill="#fffaf0" stroke="none"/>
+  </g>
+</svg>

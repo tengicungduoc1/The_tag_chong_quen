@@ -1,0 +1,4 @@
+project_id = "batcan"
+
+[functions.cq-vehicle]
+verify_jwt = false

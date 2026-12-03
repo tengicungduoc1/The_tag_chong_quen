@@ -1,0 +1,30 @@
+name: chong_quen
+description: Quản lý nhóm đồ và những lần thẻ nhìn thấy nhau.
+publish_to: 'none'
+version: 0.1.0+1
+environment:
+  sdk: ^3.13.2
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  crypto: ^3.0.7
+  flutter_map: 8.3.2
+  vector_map_tiles: 9.0.0-beta.13
+  latlong2: 0.10.1
+  http: 1.6.0
+  google_sign_in_android: 7.2.19
+  google_sign_in_platform_interface: 3.1.0
+  flutter_secure_storage: 11.2.0
+  web: ^1.1.1
+  url_launcher: 6.3.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/natural-earth-land.geojson
+    - assets/google-g.png

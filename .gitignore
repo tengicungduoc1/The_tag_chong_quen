@@ -1,0 +1,22 @@
+# Generated / local state
+.dart_tool/
+.pio/
+build/
+.gradle/
+.idea/
+.vscode/
+node_modules/
+.temp/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+local.properties
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
